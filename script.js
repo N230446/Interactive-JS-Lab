@@ -1,22 +1,10 @@
-
-// ========================================
-// 1. GLOBAL VARIABLES
-// ========================================
-
 const canteenName = "RGUKT Campus Canteen";
 const gstRate = 0.05;
 
 let cart = [];
 let customerName = "";
 
-// ========================================
-// 2. CONCEPT DETAILS
-// Definition + Syntax + Example + Output
-// ========================================
-
 const topics = {
-
-    // VARIABLES
 
     var: {
         definition: "var is used to declare a function-scoped or globally-scoped variable. It can be reassigned and redeclared.",
@@ -41,7 +29,6 @@ const topics = {
 
     global: {
         definition: "A global variable is declared outside functions and can be accessed throughout its accessible script scope.",
-        UseCase: "Storing the canteen name or application configuration.", 
         syntax: 'const canteen = "RGUKT";\nfunction display() {\n    console.log(canteen);\n}',
         example: 'const canteen = "RGUKT Canteen";\nfunction display() {\n    console.log(canteen);\n}\ndisplay();',
         output: "RGUKT Canteen"
@@ -68,7 +55,6 @@ const topics = {
         output: "500"
     },
 
-    // FUNCTIONS
 
     declaration: {
         definition: "A function declaration defines a named function using the function keyword.",
@@ -133,7 +119,6 @@ const topics = {
         output: "Order placed"
     },
 
-    // EVENTS
 
     click: {
         definition: "A click event occurs when the user clicks an HTML element.",
@@ -295,9 +280,7 @@ const topics = {
 
 };
 
-// ========================================
-// 3. DISPLAY CONCEPT DETAILS
-// ========================================
+
 
 function showTopic(topic) {
 
@@ -351,9 +334,6 @@ function showTopic(topic) {
 
 }
 
-// ========================================
-// 4. HOME
-// ========================================
 
 function welcome() {
 
@@ -362,9 +342,6 @@ function welcome() {
 
 }
 
-// ========================================
-// 5. PRACTICAL EVENTS
-// ========================================
 
 document.getElementById("testClick")
 .addEventListener("click", function() {
@@ -413,9 +390,6 @@ document.getElementById("keyboardInput")
 
 });
 
-// ========================================
-// 6. EVENT TRIGGERS
-// ========================================
 
 function triggerMessage() {
 
@@ -428,7 +402,6 @@ const triggerButton = document.getElementById("triggerButton");
 
 triggerButton.addEventListener("click", triggerMessage);
 
-// removeEventListener()
 
 document.getElementById("removeButton")
 .addEventListener("click", function() {
@@ -440,7 +413,6 @@ document.getElementById("removeButton")
 
 });
 
-// click() - Auto Add to Cart
 
 document.getElementById("autoButton")
 .addEventListener("click", function() {
@@ -449,7 +421,6 @@ document.getElementById("autoButton")
 
 });
 
-// dispatchEvent() and Custom Event
 
 const cartElement = document.getElementById("cartItems");
 
@@ -473,9 +444,6 @@ cartElement.addEventListener("cartUpdated", function(event) {
 
 });
 
-// ========================================
-// 7. POPUP BOXES
-// ========================================
 
 function showAlert() {
 
@@ -512,9 +480,7 @@ function getName() {
 
 }
 
-// ========================================
-// 8. SHOPPING CART
-// ========================================
+
 
 function addToCart(name, price) {
 
@@ -538,7 +504,6 @@ function addToCart(name, price) {
 
 }
 
-// Display Cart
 
 function displayCart() {
 
@@ -577,7 +542,6 @@ function displayCart() {
 
 }
 
-// Change Quantity
 
 function changeQuantity(index, value) {
 
@@ -593,7 +557,6 @@ function changeQuantity(index, value) {
 
 }
 
-// Remove Item
 
 function removeItem(index) {
 
@@ -603,11 +566,6 @@ function removeItem(index) {
 
 }
 
-// ========================================
-// 9. GST AND DISCOUNT
-// ========================================
-
-// Function Expression
 
 const calculateGST = function(amount) {
 
@@ -615,11 +573,11 @@ const calculateGST = function(amount) {
 
 };
 
-// Arrow Function
+
 
 const calculateDiscount = (amount) => amount * 0.10;
 
-// Calculate Bill
+
 
 function calculateBill() {
 
@@ -651,7 +609,6 @@ function calculateBill() {
 
 }
 
-// Clear Cart
 
 function clearCart() {
 
@@ -664,9 +621,6 @@ function clearCart() {
 
 }
 
-// ========================================
-// 10. PLACE ORDER
-// ========================================
 
 function placeOrder() {
 
@@ -734,7 +688,6 @@ function placeOrder() {
 
 }
 
-// Listen for Order Event
 
 document.addEventListener("orderPlaced", function(event) {
 
@@ -743,9 +696,7 @@ document.addEventListener("orderPlaced", function(event) {
 
 });
 
-// ========================================
-// 11. FOOD SEARCH
-// ========================================
+
 
 document.getElementById("foodSearch")
 .addEventListener("input", function() {
@@ -766,9 +717,6 @@ document.getElementById("foodSearch")
 
 });
 
-// ========================================
-// 12. WINDOW AND DOCUMENT EVENTS
-// ========================================
 
 document.addEventListener("DOMContentLoaded", function() {
 
@@ -787,16 +735,12 @@ window.addEventListener("resize", function() {
     console.log("Window Resized!");
 
 });
-
+ 
 window.addEventListener("scroll", function() {
 
     console.log("Page Scrolled!");
 
 });
-
-// ========================================
-// 13. IIFE
-// ========================================
 
 (function() {
 
