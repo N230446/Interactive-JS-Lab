@@ -293,3 +293,16 @@ console.log("Welcome to " + canteenName);
 displayFood();
 
 displayCart();
+
+var app=document.getElementById('typing');
+var typewriter=new Typewriter(app,{
+    loop:true,
+    delay:75
+});
+typewriter
+    .typeString('Welcome to Campus Canteen!')
+    .pauseFor(1000)
+    .deleteAll()
+    .typeString('Enjoy Decisious Food!')
+    .pauseFor(1000)
+    .start();

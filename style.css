@@ -201,3 +201,9 @@ footer {
         flex-wrap: wrap;
     }
 }
+
+#typing{
+    color:orange;
+    font-size:35px;
+    text-align:center;
+}
