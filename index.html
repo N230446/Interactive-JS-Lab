@@ -2,273 +2,72 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Campus Canteen</title>
+    <title>RGUKT Campus Canteen</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <h1>🍽️ Campus Canteen</h1>
-    <p>Fresh Food | Best Taste | Happy Students</p>
+    <!-- Navigation Bar -->
+    <header>
+        <h1>RGUKT Campus Canteen</h1>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#variables">Variables</a>
-        <a href="#functions">Functions</a>
-        <a href="#events">Events</a>
-        <a href="#triggers">Event Triggers</a>
-        <a href="#popups">Popup Boxes</a>
-        <a href="#menu">Food Menu</a>
-    </nav>
-</header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Food Menu</a>
+            <a href="#cart">My Cart</a>
+        </nav>
+    </header>
 
-<!-- HOME -->
-<section id="home" class="hero">
-    <h2>Welcome to Campus Canteen!</h2>
-    <p>Order your favourite food easily using our interactive JavaScript application.</p>
-    <button onclick="welcome()">Welcome Message</button>
-    <p id="welcomeResult"></p>
-</section>
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to RGUKT Campus Canteen!</h2>
+        <p>Fresh Food, Tasty Moments.</p>
+        <a href="#menu" class="menu-btn">Explore Menu</a>
+    </section>
 
-<!-- VARIABLES -->
-<section id="variables">
-    <h2>1. JavaScript Variables and Scope</h2>
+    <!-- Food Menu Section -->
+    <section id="menu">
 
-    <div class="buttons">
-        <h3>Variables:</h3>
-        <p><u>Definition</u>: Variables are named containers used to store and manipulate data in a 
-JavaScript program. </p><br>
-        <button onclick="showTopic('var')">var</button>
-        <button onclick="showTopic('let')">let</button>
-        <button onclick="showTopic('const')">const</button><br><br>
-        <h3>Types of Scopes:</h3>
-        <p>
-            <u>Definition</u>: Scope determines where a variable can be accessed in a JavaScript 
-program. </p><br>
-        <button onclick="showTopic('global')">Global Scope</button>
-        <button onclick="showTopic('functionScope')">Function Scope</button>
-        <button onclick="showTopic('block')">Block Scope</button>
-        <button onclick="showTopic('lexical')">Lexical Scope</button>
-    </div>
+        <h2>Our Food Menu</h2>
 
-    <div id="variablesResult" class="result">
-        Click a button to learn the concept.
-    </div>
-</section>
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favourite food..."
+        >
 
-
-<section id="functions">
-    <h2>2. JavaScript Functions</h2>
-
-    <p><u>Definition</u>: A function is a reusable block of code designed to perform a particular task. 
-Functions execute when they are called or invoked. <p>
-    <div class="buttons">
-        <h3>Types of Functions:</h3>
-        <button onclick="showTopic('declaration')">Function Declaration</button>
-        <button onclick="showTopic('expression')">Function Expression</button>
-        <button onclick="showTopic('arrow')">Arrow Function</button>
-        <button onclick="showTopic('anonymous')">Anonymous Function</button>
-        <button onclick="showTopic('iife')">IIFE</button><br>
-        <h3> Functions Based on Parameters and Return Values </h3><br>
-        <button onclick="showTopic('parameters')">With Parameters</button>
-        <button onclick="showTopic('noParameters')">Without Parameters</button>
-        <button onclick="showTopic('return')">With Return</button>
-        <button onclick="showTopic('noReturn')">Without Return</button>
-    </div>
-
-    <div id="functionsResult" class="result">
-        Click a button to learn the concept.
-    </div>
-</section>
-
-
-<section id="events">
-    <h2>3. JavaScript Events</h2>
-
-    <p><u>Definition</u>: Events are actions or occurrences detected by the browser, such as mouse 
-clicks, keyboard input, form submission and changes in HTML elements. 
-JavaScript can respond to these events by executing appropriate functions.</p>
-<br>
-    <div class="buttons">
-        <button onclick="showTopic('click')">Click Event</button>
-        <button onclick="showTopic('dblclick')">Double Click</button>
-        <button onclick="showTopic('mouseover')">Mouse Over</button>
-        <button onclick="showTopic('mouseout')">Mouse Out</button>
-        <button onclick="showTopic('keydown')">Key Down</button>
-        <button onclick="showTopic('keyup')">Key Up</button>
-        <button onclick="showTopic('input')">Input Event</button>
-        <button onclick="showTopic('change')">Change Event</button>
-        <button onclick="showTopic('focus')">Focus Event</button>
-        <button onclick="showTopic('blur')">Blur Event</button>
-        <button onclick="showTopic('submit')">Submit Event</button>
-        <button onclick="showTopic('load')">Load Event</button>
-    </div>
-
-    <h3>Practical Event Demonstration</h3>
-
-    <button id="testClick">Test Click</button>
-    <button id="testDouble">Double Click Me</button>
-
-    <div id="mouseBox">Move your mouse here</div>
-
-    <input type="text" id="keyboardInput"
-           placeholder="Type something">
-
-    <p id="eventOutput">Event output appears here.</p>
-
-    <div id="eventsResult" class="result">
-        Click a concept button to learn.
-    </div>
-</section>
-
-<!-- EVENT TRIGGERS -->
-<section id="triggers">
-    <h2>4. JavaScript Event Triggers</h2>
-    <h3>Event Handling:</h3>
-    <p><u>Definition</u>: Event handling is the process of associating a JavaScript function with an 
-event so that the function executes when that event occurs. </p>
-
-    <div class="buttons">
-        <button onclick="showTopic('inline')">Inline Event</button>
-        <button onclick="showTopic('dom')">DOM Event Property</button>
-        <button onclick="showTopic('listener')">addEventListener()</button>
-        <button onclick="showTopic('remove')">removeEventListener()</button>
-        <button onclick="showTopic('programClick')">click()</button>
-        <button onclick="showTopic('dispatch')">dispatchEvent()</button>
-        <button onclick="showTopic('custom')">Custom Event</button>
-    </div>
-
-    <div class="buttons">
-        <button id="triggerButton">Trigger Event</button>
-        <button id="autoButton">Auto Add to Cart</button>
-        <button id="removeButton">Remove Event Listener</button>
-        <button id="customButton">Generate Custom Event</button>
-    </div>
-
-    <div id="triggerOutput" class="result">
-        Event trigger output appears here.
-    </div>
-
-    <div id="triggersResult" class="result">
-        Click a concept button to learn.
-    </div>
-</section>
-
-<!-- POPUPS -->
-<section id="popups">
-    <h2>5. JavaScript Popup Boxes</h2>
-    <p><u>Definition</u>: JavaScript popup boxes are browser-provided dialog boxes used to display 
-messages, request confirmation or collect simple input from users. </p><br>
-    <div class="buttons">
-        <button onclick="showTopic('alert')">Alert Box</button>
-        <button onclick="showTopic('confirm')">Confirm Box</button>
-        <button onclick="showTopic('prompt')">Prompt Box</button>
-    </div>
-
-    <div class="buttons">
-        <button onclick="showAlert()">Test Alert</button>
-        <button onclick="confirmOrder()">Confirm Order</button>
-        <button onclick="getName()">Enter Customer Name</button>
-    </div>
-
-    <p id="popupOutput"></p>
-
-    <div id="popupsResult" class="result">
-        Click a concept button to learn.
-    </div>
-</section>
-
-<!-- FOOD MENU -->
-<section id="menu">
-    <h2>6. Food Menu and Shopping Cart</h2>
-
-    <input type="text" id="foodSearch"
-           placeholder="Search food items...">
-
-    <div class="food-container">
-
-        <div class="food-card">
-            <h3>🍚 Veg Fried Rice</h3>
-            <p>₹40</p>
-            <button onclick="addToCart('Veg Fried Rice',80)">Add to Cart</button>
-        </div>
-        <div class="food-card">
-            <h3>🍚 Veg Noodles</h3>
-            <p>₹40</p>
-            <button onclick="addToCart('Veg Noodles',80)">Add to Cart</button>
+        <div id="foodContainer" class="food-container">
         </div>
 
-        <div class="food-card">
-            <h3>🍛 Chicken Biryani</h3>
-            <p>₹120</p>
-            <button onclick="addToCart('Chicken Biryani',150)">Add to Cart</button>
-        </div>
-        
-         <div class="food-card">
-            <h3>🍛 Rambo Biryani</h3>
-            <p>₹150</p>
-            <button onclick="addToCart('Rambo Biryani',150)">Add to Cart</button>
-        </div>
+    </section>
 
-        <div class="food-card">
-            <h3>🥞 Masala Dosa</h3>
-            <p>₹30</p>
-            <button onclick="addToCart('Masala Dosa',60)">Add to Cart</button>
-        </div><br>
+    <!-- Shopping Cart Section -->
+    <section id="cart">
 
-        <div class="food-card">
-            <h3>Chicken Dosa</h3>
-            <p>₹50</p>
-            <button onclick="addToCart('Chicken Dosa',50)">Add to Cart</button>
-        </div>
-         <div class="food-card">
-            <h3>Egg Dosa</h3>
-            <p>₹40</p>
-            <button onclick="addToCart('Egg Dosa',50)">Add to Cart</button>
+        <h2>Shopping Cart</h2>
+
+        <div id="cartItems">
+            Your cart is empty.
         </div>
 
-         <div class="food-card">
-            <h3>Plain Dosa</h3>
-            <p>₹20</p>
-            <button onclick="addToCart('Plain Dosa',50)">Add to Cart</button>
-        </div>
-         <div class="food-card">
-            <h3>Pesara Dosa</h3>
-            <p>₹30</p>
-            <button onclick="addToCart('Pesara Dosa',50)">Add to Cart</button>
-        </div>
-
-        <div class="food-card">
-            <h3>🥤 Fresh Juice</h3>
-            <p>₹40</p>
-            <button onclick="addToCart('Fresh Juice',40)">Add to Cart</button>
-        </div>
-
-    </div>
-
-    <h3>🛒 Shopping Cart</h3>
-
-    <div id="cartItems">Your cart is empty.</div>
-
-    <div class="bill">
-        <p>Subtotal: ₹<span id="subtotal">0</span></p>
-        <p>GST (5%): ₹<span id="gst">0</span></p>
-        <p>Discount (10%): ₹<span id="discount">0</span></p>
-
-        <h2>Final Total: ₹<span id="finalTotal">0</span></h2>
+        <h3>Total Amount: ₹<span id="totalAmount">0</span></h3>
 
         <button onclick="placeOrder()">Place Order</button>
-        <button onclick="clearCart()">Clear Cart</button>
-    </div>
 
-    <p id="orderOutput"></p>
-</section>
+        <button class="clear-btn" onclick="clearCart()">
+            Clear Cart
+        </button>
 
-<footer>
-    <p>© 2026 Campus Canteen | JavaScript Lab Experiment 🧡</p>
-</footer>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 RGUKT Campus Canteen</p>
+        <p>Designed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
