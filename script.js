@@ -1,4 +1,3 @@
-// FOOD MENU DATA
 const foodItems = [
     {
         id: 1,
@@ -75,11 +74,9 @@ const foodItems = [
 ];
 
 
-// CART ARRAY
 let cart = [];
 
 
-// FUNCTION 1: DISPLAY FOOD ITEMS
 function displayFood(items = foodItems) {
 
     const foodContainer = document.getElementById("foodContainer");
@@ -118,7 +115,6 @@ function displayFood(items = foodItems) {
 }
 
 
-// FUNCTION 2: ADD FOOD TO CART
 function addToCart(id) {
 
     const selectedFood = foodItems.find(function(food) {
@@ -150,8 +146,6 @@ function addToCart(id) {
 
 }
 
-
-// FUNCTION 3: DISPLAY CART ITEMS
 function displayCart() {
 
     const cartItems = document.getElementById("cartItems");
@@ -205,7 +199,6 @@ function displayCart() {
 }
 
 
-// FUNCTION 4: CALCULATE BILL
 function calculateTotal() {
 
     let subtotal = 0;
@@ -216,13 +209,12 @@ function calculateTotal() {
 
     });
 
-    // GST Calculation: 5%
+   
     let gst = subtotal * 0.05;
 
-    // Discount Calculation: 10%
     let discount = subtotal * 0.10;
 
-    // Final Bill
+    
     let finalTotal = subtotal + gst - discount;
 
     document.getElementById("subtotal").textContent =
@@ -239,8 +231,6 @@ function calculateTotal() {
 
 }
 
-
-// FUNCTION 5: CHANGE QUANTITY
 function changeQuantity(id, change) {
 
     const item = cart.find(function(food) {
@@ -264,7 +254,6 @@ function changeQuantity(id, change) {
 }
 
 
-// FUNCTION 6: REMOVE ITEM
 function removeItem(id) {
 
     cart = cart.filter(function(item) {
@@ -275,8 +264,6 @@ function removeItem(id) {
 
 }
 
-
-// FUNCTION 7: SEARCH FOOD
 function searchFood() {
 
     const searchValue =
@@ -293,7 +280,6 @@ function searchFood() {
 }
 
 
-// FUNCTION 8: PLACE ORDER
 function placeOrder() {
 
     if (cart.length === 0) {
@@ -326,7 +312,6 @@ function placeOrder() {
 }
 
 
-// FUNCTION 9: CLEAR CART
 function clearCart() {
 
     if (cart.length === 0) {
@@ -354,7 +339,6 @@ function clearCart() {
 }
 
 
-// EVENT 1: ADD TO CART BUTTON CLICK
 document.getElementById("foodContainer").addEventListener(
     "click",
     function(event) {
@@ -370,8 +354,6 @@ document.getElementById("foodContainer").addEventListener(
     }
 );
 
-
-// EVENT 2: CART BUTTONS
 document.getElementById("cartItems").addEventListener(
     "click",
     function(event) {
@@ -395,29 +377,21 @@ document.getElementById("cartItems").addEventListener(
     }
 );
 
-
-// EVENT 3: SEARCH INPUT
 document.getElementById("searchInput").addEventListener(
     "input",
     searchFood
 );
 
-
-// EVENT 4: PLACE ORDER BUTTON
 document.getElementById("orderBtn").addEventListener(
     "click",
     placeOrder
 );
 
-
-// EVENT 5: CLEAR CART BUTTON
 document.getElementById("clearBtn").addEventListener(
     "click",
     clearCart
 );
 
-
-// LIBRARY 1: TYPEWRITER.JS
 if (typeof Typewriter !== "undefined") {
 
     new Typewriter("#typing", {
@@ -442,7 +416,6 @@ if (typeof Typewriter !== "undefined") {
 }
 
 
-// LIBRARY 2: GSAP
 if (typeof gsap !== "undefined") {
 
     gsap.from(".hero-content", {
@@ -456,7 +429,6 @@ if (typeof gsap !== "undefined") {
 }
 
 
-// LIBRARY 3: PARTICLES.JS
 if (typeof particlesJS !== "undefined") {
 
     particlesJS("particles-js", {
@@ -547,8 +519,6 @@ if (typeof particlesJS !== "undefined") {
 
 }
 
-
-// INITIAL DISPLAY
 displayFood();
 
 displayCart();
