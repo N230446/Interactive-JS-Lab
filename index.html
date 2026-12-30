@@ -1,35 +1,57 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RGUKT Campus Canteen</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <!-- Navigation Bar -->
     <header>
-        <h1>RGUKT Campus Canteen</h1>
+        <nav class="navbar">
+            <h2 class="logo">Campus<span>Canteen</span></h2>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#menu">Food Menu</a>
-            <a href="#cart">My Cart</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+                <li><a href="#cart">My Cart</a></li>
+            </ul>
         </nav>
     </header>
 
     <!-- Home Section -->
-    <section id="home">
-        <h1 id="typing"></h1>
-        <p>Enjoy delicious food!</p>
-        <a href="#menu" class="menu-btn">Explore Menu</a>
+    <section id="home" class="hero">
+
+        <div id="particles-js"></div>
+
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO OUR</p>
+
+            <h1>RGUKT Campus Canteen</h1>
+
+            <h2 class="typing-line">
+                Enjoy Your <span id="typing"></span>
+            </h2>
+
+            <p>
+                Delicious food, affordable prices and happy moments
+                with your friends.
+            </p>
+
+            <a href="#menu" class="menu-btn">Explore Menu</a>
+        </div>
+
     </section>
 
     <!-- Food Menu Section -->
-    <section id="menu">
+    <section id="menu" class="menu-section">
 
-        <h2>Our Food Menu</h2>
+        <h2 class="section-title">Our Food Menu</h2>
+        <p class="section-description">
+            Choose your favourite food from our canteen.
+        </p>
 
         <input
             type="text"
@@ -37,38 +59,77 @@
             placeholder="Search your favourite food..."
         >
 
-        <div id="foodContainer" class="food-container">
-        </div>
+        <div id="foodContainer" class="food-container"></div>
 
     </section>
 
-    <!-- Shopping Cart Section -->
-    <section id="cart">
+    <!-- Cart Section -->
+    <section id="cart" class="cart-section">
 
-        <h2>Shopping Cart</h2>
+        <h2 class="section-title">🛒Your Shopping Cart</h2>
 
-        <div id="cartItems">
-            Your cart is empty.
+        <div id="cartItems" class="cart-items">
+            <p class="empty-cart">Your cart is empty.</p>
         </div>
 
-        <h3>Total Amount: ₹<span id="totalAmount">0</span></h3>
+        <div class="bill-box">
 
-        <button onclick="placeOrder()">Place Order</button>
+            <h3>Bill Summary</h3>
 
-        <button class="clear-btn" onclick="clearCart()">
-            Clear Cart
-        </button>
+            <div class="bill-row">
+                <span>Subtotal</span>
+                <span>₹<span id="subtotal">0.00</span></span>
+            </div>
+
+            <div class="bill-row">
+                <span>GST (5%)</span>
+                <span>₹<span id="gst">0.00</span></span>
+            </div>
+
+            <div class="bill-row discount">
+                <span>Discount (10%)</span>
+                <span>- ₹<span id="discount">0.00</span></span>
+            </div>
+
+            <hr>
+
+            <div class="bill-row total">
+                <span>Final Total</span>
+                <span>₹<span id="finalTotal">0.00</span></span>
+            </div>
+
+            <button id="orderBtn" class="order-btn">
+                Place Order
+            </button>
+
+            <button id="clearBtn" class="clear-btn">
+                Clear Cart
+            </button>
+
+        </div>
 
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 RGUKT Campus Canteen</p>
-        <p>Designed using HTML, CSS and JavaScript</p>
+        <h3>Campus Canteen</h3>
+        <p>Fresh Food | Affordable Prices | Happy Students</p>
+        <p>© 2026 RGUKT Campus Canteen. All Rights Reserved.</p>
     </footer>
 
- 
+    <!-- JavaScript Libraries -->
+
+    <!-- Typewriter.js -->
     <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <!-- Main JavaScript File -->
     <script src="script.js"></script>
+
 </body>
 </html>
